@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T07:20:56Z",
+  "updated_at": "2026-11-29T20:28:06Z",
   "fx_date": "2026-11-29",
   "base": "INR",
   "notice": "Daily reference rates for estimates only. Not live trading, bank or card rates.",
@@ -10,230 +10,230 @@
   },
   "rates": {
     "USD": {
-      "base_per_unit": 92.62,
-      "unit_per_base": 0.0107968,
+      "base_per_unit": 92.63,
+      "unit_per_base": 0.01079564,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "EUR": {
-      "base_per_unit": 101.5938,
-      "unit_per_base": 0.00984312,
+      "base_per_unit": 101.6059,
+      "unit_per_base": 0.00984195,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "GBP": {
-      "base_per_unit": 121.598,
-      "unit_per_base": 0.00822382,
+      "base_per_unit": 121.6175,
+      "unit_per_base": 0.0082225,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "JPY": {
-      "base_per_unit": 0.580908,
-      "unit_per_base": 1.72144245,
+      "base_per_unit": 0.580971,
+      "unit_per_base": 1.72125661,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "CNY": {
-      "base_per_unit": 13.9186,
-      "unit_per_base": 0.07184625,
+      "base_per_unit": 13.9209,
+      "unit_per_base": 0.07183418,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "AUD": {
-      "base_per_unit": 61.5497,
-      "unit_per_base": 0.01624703,
+      "base_per_unit": 61.5727,
+      "unit_per_base": 0.01624096,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "CAD": {
-      "base_per_unit": 65.0558,
-      "unit_per_base": 0.01537141,
+      "base_per_unit": 65.0629,
+      "unit_per_base": 0.01536975,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "CHF": {
-      "base_per_unit": 110.9634,
-      "unit_per_base": 0.00901198,
+      "base_per_unit": 110.966,
+      "unit_per_base": 0.00901177,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "SGD": {
-      "base_per_unit": 71.7984,
-      "unit_per_base": 0.01392788,
+      "base_per_unit": 71.8062,
+      "unit_per_base": 0.01392637,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "HKD": {
-      "base_per_unit": 11.8142,
-      "unit_per_base": 0.08464371,
+      "base_per_unit": 11.8161,
+      "unit_per_base": 0.08463025,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "NZD": {
-      "base_per_unit": 50.7702,
-      "unit_per_base": 0.01969661,
+      "base_per_unit": 50.7729,
+      "unit_per_base": 0.01969556,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "AED": {
-      "base_per_unit": 25.2199,
-      "unit_per_base": 0.03965126,
+      "base_per_unit": 25.2226,
+      "unit_per_base": 0.03964698,
       "pegged_to_usd": true,
       "rate_date": null
     },
     "SAR": {
-      "base_per_unit": 24.6987,
-      "unit_per_base": 0.04048802,
+      "base_per_unit": 24.7013,
+      "unit_per_base": 0.04048364,
       "pegged_to_usd": true,
       "rate_date": null
     },
     "QAR": {
-      "base_per_unit": 25.4451,
-      "unit_per_base": 0.03930037,
+      "base_per_unit": 25.4478,
+      "unit_per_base": 0.03929612,
       "pegged_to_usd": true,
       "rate_date": null
     },
     "KWD": {
-      "base_per_unit": 298.1298,
-      "unit_per_base": 0.00335424,
+      "base_per_unit": 298.1332,
+      "unit_per_base": 0.0033542,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "BHD": {
-      "base_per_unit": 246.3298,
-      "unit_per_base": 0.0040596,
+      "base_per_unit": 246.3564,
+      "unit_per_base": 0.00405916,
       "pegged_to_usd": true,
       "rate_date": null
     },
     "OMR": {
-      "base_per_unit": 240.8843,
-      "unit_per_base": 0.00415137,
+      "base_per_unit": 240.9103,
+      "unit_per_base": 0.00415092,
       "pegged_to_usd": true,
       "rate_date": null
     },
     "THB": {
-      "base_per_unit": 2.7252,
-      "unit_per_base": 0.36695098,
+      "base_per_unit": 2.7259,
+      "unit_per_base": 0.36685739,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "MYR": {
-      "base_per_unit": 22.4899,
-      "unit_per_base": 0.04446448,
+      "base_per_unit": 22.4917,
+      "unit_per_base": 0.04446076,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "IDR": {
-      "base_per_unit": 0.00504906,
-      "unit_per_base": 198.05657525,
+      "base_per_unit": 0.00504961,
+      "unit_per_base": 198.03519378,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "PHP": {
-      "base_per_unit": 1.4536,
-      "unit_per_base": 0.68795077,
+      "base_per_unit": 1.4537,
+      "unit_per_base": 0.68789809,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "VND": {
-      "base_per_unit": 0.00358229,
-      "unit_per_base": 279.15137119,
+      "base_per_unit": 0.00358253,
+      "unit_per_base": 279.13203066,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "KRW": {
-      "base_per_unit": 0.0691106,
-      "unit_per_base": 14.46955301,
+      "base_per_unit": 0.0691656,
+      "unit_per_base": 14.45805894,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "ZAR": {
-      "base_per_unit": 5.3179,
-      "unit_per_base": 0.18804254,
+      "base_per_unit": 5.3209,
+      "unit_per_base": 0.18793695,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "BRL": {
-      "base_per_unit": 16.3109,
-      "unit_per_base": 0.06130857,
+      "base_per_unit": 16.3527,
+      "unit_per_base": 0.06115189,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "MXN": {
-      "base_per_unit": 4.7242,
-      "unit_per_base": 0.21167458,
+      "base_per_unit": 4.7241,
+      "unit_per_base": 0.2116798,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "TRY": {
       "base_per_unit": 1.826,
-      "unit_per_base": 0.54765709,
+      "unit_per_base": 0.54764115,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "RUB": {
-      "base_per_unit": 1.1266,
-      "unit_per_base": 0.88760527,
+      "base_per_unit": 1.1269,
+      "unit_per_base": 0.88740149,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "SEK": {
-      "base_per_unit": 9.0596,
-      "unit_per_base": 0.11038005,
+      "base_per_unit": 9.0616,
+      "unit_per_base": 0.11035626,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "NOK": {
-      "base_per_unit": 9.4825,
-      "unit_per_base": 0.10545778,
+      "base_per_unit": 9.4855,
+      "unit_per_base": 0.10542373,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "DKK": {
-      "base_per_unit": 13.585,
-      "unit_per_base": 0.07361045,
+      "base_per_unit": 13.5869,
+      "unit_per_base": 0.07360035,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "CZK": {
-      "base_per_unit": 4.1549,
-      "unit_per_base": 0.24068236,
+      "base_per_unit": 4.1547,
+      "unit_per_base": 0.24068876,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "PLN": {
-      "base_per_unit": 22.6976,
-      "unit_per_base": 0.04405744,
+      "base_per_unit": 22.7006,
+      "unit_per_base": 0.0440516,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "HUF": {
-      "base_per_unit": 0.273789,
-      "unit_per_base": 3.65245087,
+      "base_per_unit": 0.273883,
+      "unit_per_base": 3.65119292,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "LKR": {
-      "base_per_unit": 0.278632,
-      "unit_per_base": 3.58896567,
+      "base_per_unit": 0.278628,
+      "unit_per_base": 3.58901004,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "BDT": {
-      "base_per_unit": 0.740841,
-      "unit_per_base": 1.34981645,
+      "base_per_unit": 0.740981,
+      "unit_per_base": 1.34956278,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "NPR": {
-      "base_per_unit": 0.625262,
-      "unit_per_base": 1.5993306,
+      "base_per_unit": 0.624781,
+      "unit_per_base": 1.60056137,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     },
     "PKR": {
-      "base_per_unit": 0.33432,
-      "unit_per_base": 2.99114662,
+      "base_per_unit": 0.334344,
+      "unit_per_base": 2.99093166,
       "pegged_to_usd": false,
       "rate_date": "2026-11-29"
     }
