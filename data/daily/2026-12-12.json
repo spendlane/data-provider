@@ -1,0 +1,790 @@
+{
+  "schema": 3,
+  "updated_at": "2026-12-12T05:51:12Z",
+  "fx_date": "2026-12-12",
+  "notice": "Estimated market values derived for in-app display only. Not a dealer quote.",
+  "attribution": {
+    "text": "Metal prices by MetalCharts",
+    "url": "https://metalcharts.org"
+  },
+  "countries": {
+    "AE": {
+      "currency": "AED",
+      "fx_per_usd": 3.6725,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "tola": 11.6638038,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 440.298,
+        "22K": 403.313,
+        "18K": 330.2235,
+        "14K": 257.5743
+      }
+    },
+    "AU": {
+      "currency": "AUD",
+      "fx_per_usd": 1.5285,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 183.2527,
+        "22K": 167.8595,
+        "18K": 137.4395,
+        "14K": 107.2028
+      }
+    },
+    "BD": {
+      "currency": "BDT",
+      "fx_per_usd": 124.7,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "vori (bhori)": 11.6638038
+      },
+      "price_per_gram": {
+        "24K": 14950.3504,
+        "22K": 13694.521,
+        "18K": 11212.7628,
+        "14K": 8745.955
+      }
+    },
+    "BH": {
+      "currency": "BHD",
+      "fx_per_usd": 0.376,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 45.0788,
+        "22K": 41.2922,
+        "18K": 33.8091,
+        "14K": 26.3711
+      }
+    },
+    "BR": {
+      "currency": "BRL",
+      "fx_per_usd": 5.7274,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1
+      },
+      "price_per_gram": {
+        "24K": 686.6611,
+        "22K": 628.9816,
+        "18K": 514.9958,
+        "14K": 401.6967
+      }
+    },
+    "CA": {
+      "currency": "CAD",
+      "fx_per_usd": 1.4342,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 171.947,
+        "22K": 157.5035,
+        "18K": 128.9603,
+        "14K": 100.589
+      }
+    },
+    "CH": {
+      "currency": "CHF",
+      "fx_per_usd": 0.85912,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 103.0004,
+        "22K": 94.3483,
+        "18K": 77.2503,
+        "14K": 60.2552
+      }
+    },
+    "CN": {
+      "currency": "CNY",
+      "fx_per_usd": 6.6737,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 800.1135,
+        "22K": 732.904,
+        "18K": 600.0851,
+        "14K": 468.0664
+      }
+    },
+    "CZ": {
+      "currency": "CZK",
+      "fx_per_usd": 22.593,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 2708.687,
+        "22K": 2481.1573,
+        "18K": 2031.5152,
+        "14K": 1584.5819
+      }
+    },
+    "DK": {
+      "currency": "DKK",
+      "fx_per_usd": 6.9018,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1
+      },
+      "price_per_gram": {
+        "24K": 827.4605,
+        "22K": 757.9538,
+        "18K": 620.5954,
+        "14K": 484.0644
+      }
+    },
+    "EU": {
+      "currency": "EUR",
+      "fx_per_usd": 0.92397,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 110.7753,
+        "22K": 101.4701,
+        "18K": 83.0814,
+        "14K": 64.8035
+      }
+    },
+    "GB": {
+      "currency": "GBP",
+      "fx_per_usd": 0.77051,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 92.3769,
+        "22K": 84.6172,
+        "18K": 69.2826,
+        "14K": 54.0405
+      }
+    },
+    "HK": {
+      "currency": "HKD",
+      "fx_per_usd": 7.8376,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "tael": 37.429,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 939.6541,
+        "22K": 860.7232,
+        "18K": 704.7406,
+        "14K": 549.6976
+      }
+    },
+    "HU": {
+      "currency": "HUF",
+      "fx_per_usd": 340.05,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 40768.7784,
+        "22K": 37344.201,
+        "18K": 30576.5838,
+        "14K": 23849.7353
+      }
+    },
+    "ID": {
+      "currency": "IDR",
+      "fx_per_usd": 18377.0,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1
+      },
+      "price_per_gram": {
+        "24K": 2203228.4657,
+        "22K": 2018157.2746,
+        "18K": 1652421.3493,
+        "14K": 1288888.6525
+      }
+    },
+    "IN": {
+      "currency": "INR",
+      "fx_per_usd": 92.51,
+      "adjustments": {
+        "import_duty": 0.15,
+        "market_premium": 0.0,
+        "sales_tax": 0.03
+      },
+      "adjustments_verified": true,
+      "units": {
+        "gram": 1,
+        "8 grams (pavan)": 8,
+        "10 grams": 10,
+        "tola": 11.6638038
+      },
+      "price_per_gram": {
+        "24K": 12754.735,
+        "22K": 11683.3373,
+        "18K": 9566.0513,
+        "14K": 7461.52
+      }
+    },
+    "JP": {
+      "currency": "JPY",
+      "fx_per_usd": 161.34,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1
+      },
+      "price_per_gram": {
+        "24K": 19343.1398,
+        "22K": 17718.3161,
+        "18K": 14507.3549,
+        "14K": 11315.7368
+      }
+    },
+    "KR": {
+      "currency": "KRW",
+      "fx_per_usd": 1324.12,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "don": 3.75
+      },
+      "price_per_gram": {
+        "24K": 158749.4627,
+        "22K": 145414.5078,
+        "18K": 119062.097,
+        "14K": 92868.4357
+      }
+    },
+    "KW": {
+      "currency": "KWD",
+      "fx_per_usd": 0.31138,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 37.3315,
+        "22K": 34.1957,
+        "18K": 27.9986,
+        "14K": 21.8389
+      }
+    },
+    "LK": {
+      "currency": "LKR",
+      "fx_per_usd": 332.94,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "8 grams (pavan)": 8
+      },
+      "price_per_gram": {
+        "24K": 39916.3566,
+        "22K": 36563.3827,
+        "18K": 29937.2675,
+        "14K": 23351.0686
+      }
+    },
+    "MX": {
+      "currency": "MXN",
+      "fx_per_usd": 19.8857,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 2384.1073,
+        "22K": 2183.8423,
+        "18K": 1788.0805,
+        "14K": 1394.7028
+      }
+    },
+    "MY": {
+      "currency": "MYR",
+      "fx_per_usd": 4.1578,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 498.4809,
+        "22K": 456.6085,
+        "18K": 373.8607,
+        "14K": 291.6113
+      }
+    },
+    "NO": {
+      "currency": "NOK",
+      "fx_per_usd": 9.8887,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1
+      },
+      "price_per_gram": {
+        "24K": 1185.5616,
+        "22K": 1085.9744,
+        "18K": 889.1712,
+        "14K": 693.5535
+      }
+    },
+    "NP": {
+      "currency": "NPR",
+      "fx_per_usd": 148.33,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "tola": 11.6638038
+      },
+      "price_per_gram": {
+        "24K": 17783.3639,
+        "22K": 16289.5613,
+        "18K": 13337.5229,
+        "14K": 10403.2679
+      }
+    },
+    "NZ": {
+      "currency": "NZD",
+      "fx_per_usd": 1.8543,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 222.313,
+        "22K": 203.6387,
+        "18K": 166.7348,
+        "14K": 130.0531
+      }
+    },
+    "OM": {
+      "currency": "OMR",
+      "fx_per_usd": 0.3845,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 46.0979,
+        "22K": 42.2257,
+        "18K": 34.5734,
+        "14K": 26.9673
+      }
+    },
+    "PH": {
+      "currency": "PHP",
+      "fx_per_usd": 64.074,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1
+      },
+      "price_per_gram": {
+        "24K": 7681.8665,
+        "22K": 7036.5897,
+        "18K": 5761.3999,
+        "14K": 4493.8919
+      }
+    },
+    "PK": {
+      "currency": "PKR",
+      "fx_per_usd": 277.15,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "10 grams": 10,
+        "tola": 11.6638038
+      },
+      "price_per_gram": {
+        "24K": 33227.6633,
+        "22K": 30436.5396,
+        "18K": 24920.7475,
+        "14K": 19438.1831
+      }
+    },
+    "PL": {
+      "currency": "PLN",
+      "fx_per_usd": 4.1238,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 494.4046,
+        "22K": 452.8746,
+        "18K": 370.8035,
+        "14K": 289.2267
+      }
+    },
+    "QA": {
+      "currency": "QAR",
+      "fx_per_usd": 3.64,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 436.4016,
+        "22K": 399.7438,
+        "18K": 327.3012,
+        "14K": 255.2949
+      }
+    },
+    "RU": {
+      "currency": "RUB",
+      "fx_per_usd": 82.55,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1
+      },
+      "price_per_gram": {
+        "24K": 9896.9641,
+        "22K": 9065.6191,
+        "18K": 7422.7231,
+        "14K": 5789.724
+      }
+    },
+    "SA": {
+      "currency": "SAR",
+      "fx_per_usd": 3.75,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 449.5895,
+        "22K": 411.824,
+        "18K": 337.1921,
+        "14K": 263.0099
+      }
+    },
+    "SE": {
+      "currency": "SEK",
+      "fx_per_usd": 10.4079,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1
+      },
+      "price_per_gram": {
+        "24K": 1247.8088,
+        "22K": 1142.9928,
+        "18K": 935.8566,
+        "14K": 729.9681
+      }
+    },
+    "SG": {
+      "currency": "SGD",
+      "fx_per_usd": 1.2948,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 155.2343,
+        "22K": 142.1946,
+        "18K": 116.4257,
+        "14K": 90.812
+      }
+    },
+    "TH": {
+      "currency": "THB",
+      "fx_per_usd": 33.928,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "baht weight": 15.244
+      },
+      "price_per_gram": {
+        "24K": 4067.6463,
+        "22K": 3725.964,
+        "18K": 3050.7347,
+        "14K": 2379.5731
+      }
+    },
+    "TR": {
+      "currency": "TRY",
+      "fx_per_usd": 51.142,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 6131.442,
+        "22K": 5616.4009,
+        "18K": 4598.5815,
+        "14K": 3586.8936
+      }
+    },
+    "US": {
+      "currency": "USD",
+      "fx_per_usd": 1.0,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 119.8905,
+        "22K": 109.8197,
+        "18K": 89.9179,
+        "14K": 70.136
+      }
+    },
+    "VN": {
+      "currency": "VND",
+      "fx_per_usd": 26034.0,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "chi": 3.75,
+        "luong (tael)": 37.5
+      },
+      "price_per_gram": {
+        "24K": 3121230.3356,
+        "22K": 2859046.9874,
+        "18K": 2340922.7517,
+        "14K": 1825919.7463
+      }
+    },
+    "ZA": {
+      "currency": "ZAR",
+      "fx_per_usd": 17.4715,
+      "adjustments": {
+        "import_duty": 0.0,
+        "market_premium": 0.0,
+        "sales_tax": 0.0
+      },
+      "adjustments_verified": false,
+      "units": {
+        "gram": 1,
+        "ounce": 31.1034768
+      },
+      "price_per_gram": {
+        "24K": 2094.6676,
+        "22K": 1918.7155,
+        "18K": 1571.0007,
+        "14K": 1225.3805
+      }
+    }
+  }
+}
