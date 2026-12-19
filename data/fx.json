@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T11:58:22Z",
+  "updated_at": "2026-12-19T16:59:31Z",
   "fx_date": "2026-12-20",
   "base": "INR",
   "notice": "Daily reference rates for estimates only. Not live trading, bank or card rates.",
@@ -22,8 +22,8 @@
       "rate_date": "2026-12-20"
     },
     "GBP": {
-      "base_per_unit": 117.9971,
-      "unit_per_base": 0.00847479,
+      "base_per_unit": 117.9986,
+      "unit_per_base": 0.00847468,
       "pegged_to_usd": false,
       "rate_date": "2026-12-20"
     },
@@ -40,8 +40,8 @@
       "rate_date": "2026-12-20"
     },
     "AUD": {
-      "base_per_unit": 59.4175,
-      "unit_per_base": 0.01683006,
+      "base_per_unit": 59.4213,
+      "unit_per_base": 0.01682898,
       "pegged_to_usd": false,
       "rate_date": "2026-12-20"
     },
@@ -178,14 +178,14 @@
       "rate_date": "2026-12-20"
     },
     "SEK": {
-      "base_per_unit": 8.7233,
-      "unit_per_base": 0.11463507,
+      "base_per_unit": 8.7237,
+      "unit_per_base": 0.11462965,
       "pegged_to_usd": false,
       "rate_date": "2026-12-20"
     },
     "NOK": {
-      "base_per_unit": 9.1841,
-      "unit_per_base": 0.10888407,
+      "base_per_unit": 9.1847,
+      "unit_per_base": 0.10887648,
       "pegged_to_usd": false,
       "rate_date": "2026-12-20"
     },
@@ -196,20 +196,20 @@
       "rate_date": "2026-12-20"
     },
     "CZK": {
-      "base_per_unit": 4.031,
-      "unit_per_base": 0.24807505,
+      "base_per_unit": 4.0309,
+      "unit_per_base": 0.24808589,
       "pegged_to_usd": false,
       "rate_date": "2026-12-20"
     },
     "PLN": {
-      "base_per_unit": 22.2086,
-      "unit_per_base": 0.04502765,
+      "base_per_unit": 22.2107,
+      "unit_per_base": 0.04502332,
       "pegged_to_usd": false,
       "rate_date": "2026-12-20"
     },
     "HUF": {
-      "base_per_unit": 0.269833,
-      "unit_per_base": 3.70599718,
+      "base_per_unit": 0.269825,
+      "unit_per_base": 3.70610563,
       "pegged_to_usd": false,
       "rate_date": "2026-12-20"
     },
