@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-19T16:59:31Z",
+  "updated_at": "2026-12-19T21:13:47Z",
   "fx_date": "2026-12-20",
   "base": "INR",
   "notice": "Daily reference rates for estimates only. Not live trading, bank or card rates.",
@@ -16,14 +16,14 @@
       "rate_date": "2026-12-20"
     },
     "EUR": {
-      "base_per_unit": 98.7608,
-      "unit_per_base": 0.01012547,
+      "base_per_unit": 98.7661,
+      "unit_per_base": 0.01012493,
       "pegged_to_usd": false,
       "rate_date": "2026-12-20"
     },
     "GBP": {
-      "base_per_unit": 117.9986,
-      "unit_per_base": 0.00847468,
+      "base_per_unit": 118.0046,
+      "unit_per_base": 0.00847424,
       "pegged_to_usd": false,
       "rate_date": "2026-12-20"
     },
@@ -34,8 +34,8 @@
       "rate_date": "2026-12-20"
     },
     "CNY": {
-      "base_per_unit": 13.7598,
-      "unit_per_base": 0.07267541,
+      "base_per_unit": 13.7604,
+      "unit_per_base": 0.07267216,
       "pegged_to_usd": false,
       "rate_date": "2026-12-20"
     },
@@ -154,8 +154,8 @@
       "rate_date": "2026-12-20"
     },
     "BRL": {
-      "base_per_unit": 16.1633,
-      "unit_per_base": 0.06186856,
+      "base_per_unit": 16.1675,
+      "unit_per_base": 0.06185229,
       "pegged_to_usd": false,
       "rate_date": "2026-12-19"
     },
