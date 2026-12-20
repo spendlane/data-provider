@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T17:17:39Z",
-  "fx_date": "2026-12-20",
+  "updated_at": "2026-12-20T21:32:54Z",
+  "fx_date": "2026-12-21",
   "base": "INR",
   "notice": "Daily reference rates for estimates only. Not live trading, bank or card rates.",
   "source": {
@@ -13,37 +13,37 @@
       "base_per_unit": 92.23,
       "unit_per_base": 0.01084246,
       "pegged_to_usd": false,
-      "rate_date": "2026-12-20"
+      "rate_date": "2026-12-21"
     },
     "EUR": {
-      "base_per_unit": 98.7716,
-      "unit_per_base": 0.01012436,
+      "base_per_unit": 98.7674,
+      "unit_per_base": 0.0101248,
       "pegged_to_usd": false,
-      "rate_date": "2026-12-20"
+      "rate_date": "2026-12-21"
     },
     "GBP": {
       "base_per_unit": 118.0363,
       "unit_per_base": 0.00847197,
       "pegged_to_usd": false,
-      "rate_date": "2026-12-20"
+      "rate_date": "2026-12-21"
     },
     "JPY": {
       "base_per_unit": 0.570624,
       "unit_per_base": 1.75246666,
       "pegged_to_usd": false,
-      "rate_date": "2026-12-20"
+      "rate_date": "2026-12-21"
     },
     "CNY": {
       "base_per_unit": 13.7669,
       "unit_per_base": 0.07263797,
       "pegged_to_usd": false,
-      "rate_date": "2026-12-20"
+      "rate_date": "2026-12-21"
     },
     "AUD": {
-      "base_per_unit": 59.4764,
-      "unit_per_base": 0.0168134,
+      "base_per_unit": 59.4802,
+      "unit_per_base": 0.01681232,
       "pegged_to_usd": false,
-      "rate_date": "2026-12-20"
+      "rate_date": "2026-12-21"
     },
     "CAD": {
       "base_per_unit": 63.8977,
@@ -70,10 +70,10 @@
       "rate_date": "2026-12-20"
     },
     "NZD": {
-      "base_per_unit": 49.3499,
-      "unit_per_base": 0.02026347,
+      "base_per_unit": 49.3525,
+      "unit_per_base": 0.02026239,
       "pegged_to_usd": false,
-      "rate_date": "2026-12-20"
+      "rate_date": "2026-12-21"
     },
     "AED": {
       "base_per_unit": 25.1137,
